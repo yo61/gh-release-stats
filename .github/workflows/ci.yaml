@@ -42,8 +42,8 @@ jobs:
         with:
           prek-version: 0.4.13
         env:
-          # jactionlint's online rules (yo61/global decisions/2026-10-17-retire-zizmor.md).
-          JACTIONLINT_ONLINE: 1
+          # arbitre's online rules (yo61/global decisions/2026-10-17-retire-zizmor.md).
+          ARBITRE_ONLINE: 1
           GITHUB_TOKEN: ${{ github.token }}
 
   pytest:
