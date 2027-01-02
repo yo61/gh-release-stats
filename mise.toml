@@ -3,7 +3,7 @@
 # Pinned to the series, not a patch: mise withholds releases younger than its
 # `minimum_release_age`, so a patch pin resolves to something mise will not
 # install for days.
-uv = "0.12"
+uv = "0.14"
 task = "3"
 
 [env]

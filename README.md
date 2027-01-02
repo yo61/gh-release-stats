@@ -83,13 +83,13 @@ JSON (`--json`):
 
 [mise](https://mise.jdx.dev) is required for development. It supplies the uv
 version `pyproject.toml` pins via `[tool.uv] required-version` (uv refuses to
-run outside `>=0.12,<0.13`), it supplies `task`, and it sets `UV_FROZEN=1`.
+run outside `>=0.14,<0.15`), it supplies `task`, and it sets `UV_FROZEN=1`.
 Without it you get a uv that may refuse to run, no `task`, and no protection
 against an accidental relock.
 
 ```bash
 mise trust               # first time only, in this directory
-mise install             # uv 0.12.x and task, per mise.toml
+mise install             # uv 0.14.x and task, per mise.toml
 ```
 
 `prek` is not supplied by mise — install it separately (`brew install prek`).
