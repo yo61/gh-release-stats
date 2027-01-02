@@ -89,7 +89,7 @@ against an accidental relock.
 
 ```bash
 mise trust               # first time only, in this directory
-mise install             # uv 0.14.x and task, per mise.toml
+mise install             # uv 0.14.x, task and arbitre, per mise.toml
 ```
 
 `prek` is not supplied by mise — install it separately (`brew install prek`).
