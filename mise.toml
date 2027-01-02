@@ -5,6 +5,7 @@
 # install for days.
 uv = "0.14"
 task = "3"
+"github:jdx/arbitre" = "3.1.0"
 
 [env]
 # Stop ad-hoc `uv run` from rewriting uv.lock as a side effect. The lockfile
@@ -14,6 +15,6 @@ task = "3"
 # This value also disables the commands you would reach for to work around it.
 # `uv lock` becomes a no-op that exits 0, and `uv lock --check` degrades to a
 # warning that also exits 0 -- so neither reports drift. `uv sync --locked`,
-# which CI runs, is a hard error here. CI never loads mise, so it sees none of
-# this. `task uv:lock` lifts UV_FROZEN for exactly one command.
+# which CI runs, is a hard error here. CI sets `env: false` on mise-action, so it
+# sees none of this. `task uv:lock` lifts UV_FROZEN for exactly one command.
 UV_FROZEN = "1"
